@@ -1,0 +1,16 @@
+import tkinter as tk
+root = tk.Tk()
+root.title("Check & Radio Example")
+var1 = tk.IntVar()   
+var2 = tk.IntVar()
+tk.Checkbutton(root, text="Option 1", variable=var1).pack()
+tk.Checkbutton(root, text="Option 2", variable=var2).pack()
+choice = tk.StringVar()  
+tk.Radiobutton(root, text="Male", variable=choice, value="Male").pack()
+tk.Radiobutton(root, text="Female", variable=choice, value="Female").pack()
+def show():  
+    print("Check 1:", var1.get())
+    print("Check 2:", var2.get())
+    print("Selected:", choice.get())
+tk.Button(root, text="Submit", command=show).pack()
+root.mainloop()
